@@ -22,7 +22,7 @@
   },
   "dependencies": {
     "@capraconsulting/webapp-deploy-lambda": "2.5.214",
-    "@liflig/cdk": "3.34.10",
+    "@liflig/cdk": "3.35.0",
     "aws-cdk-lib": "2.276.0",
     "constructs": "10.8.1"
   }
