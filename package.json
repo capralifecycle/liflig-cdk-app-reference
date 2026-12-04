@@ -21,7 +21,7 @@
     "typescript": "7.0.2"
   },
   "dependencies": {
-    "@capraconsulting/webapp-deploy-lambda": "2.5.214",
+    "@capraconsulting/webapp-deploy-lambda": "2.5.215",
     "@liflig/cdk": "3.35.0",
     "aws-cdk-lib": "2.276.0",
     "constructs": "10.8.1"
